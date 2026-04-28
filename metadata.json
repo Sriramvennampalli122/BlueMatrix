@@ -1,0 +1,8 @@
+{
+  "name": "BlueMatrix: Edge AI Microplastic Surveillance",
+  "description": "A high-performance surveillance platform for real-time microplastic detection and ocean health monitoring using Edge AI and IoT sensors.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
